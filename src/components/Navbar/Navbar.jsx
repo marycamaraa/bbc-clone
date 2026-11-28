@@ -1,8 +1,12 @@
 import { Link, useLocation } from "react-router-dom";
-import { Search } from "lucide-react";
+import { Search, X } from "lucide-react";
+import { useRef, useState } from "react";
+
 import "./Navbar.css";
 
 function Navbar() {
+  const [moreOpen, setMoreOpen] = useState(false);
+  const moreButtonRef = useRef(null);
   const { pathname } = useLocation();
   const darkRoutes = ["/sport", "/iplayer", "/sounds"];
   const isDark = darkRoutes.some(
@@ -80,18 +84,63 @@ function Navbar() {
               Bitesize
             </Link>
           </li>
-          <Link to="/more" className="more" aria-label="More" />
+
+          <li>
+            <button
+              ref={moreButtonRef}
+              type="button"
+              className="more"
+              aria-label="More"
+              aria-expanded={moreOpen}
+              aria-controls={moreOpen ? "more-menu" : undefined}
+              onClick={() => setMoreOpen((open) => !open)}
+            />
+          </li>
         </ul>
-        <form action="./search" className="search-form">
+
+        <Link
+          to="/search-button"
+          className="nav-search"
+          onClick={() => setMoreOpen(false)}
+        >
           <Search className="search-icon" size={20} aria-hidden="true" />
-          <input
-            className="nav-search"
-            type="search"
-            placeholder="Search BBC"
-            aria-label="Search BBC"
-          />
-        </form>
+          Search BBC
+        </Link>
       </div>
+
+      {moreOpen && (
+        <ul className="more-menu" id="more-menu">
+          <li>
+            <Link to="/cbeebies" onClick={() => setMoreOpen(false)}>
+              CBeebies
+            </Link>
+          </li>
+          <li>
+            <Link to="/cbbc" onClick={() => setMoreOpen(false)}>
+              CBBC
+            </Link>
+          </li>
+          <li>
+            <Link to="/food" onClick={() => setMoreOpen(false)}>
+              Food
+            </Link>
+          </li>
+
+          <li className="more-close-item">
+            <button
+              type="button"
+              className="more-close"
+              aria-label="Close more menu"
+              onClick={() => {
+                setMoreOpen(false);
+                moreButtonRef.current?.focus();
+              }}
+            >
+              <X aria-hidden="true" />
+            </button>
+          </li>
+        </ul>
+      )}
     </nav>
   );
 }

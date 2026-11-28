@@ -1,5 +1,6 @@
 .nav-container {
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
   border-bottom: 1px solid var(--grey-200-b);
@@ -102,6 +103,60 @@
   justify-content: center;
   width: 32px;
   height: 32px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.more-menu {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 24px;
+  padding-left: calc(
+    max(24px, (100% - var(--page-content-width)) / 2) +
+      var(--page-content-inset)
+  );
+  margin: 0;
+  list-style: none;
+  background: var(--white);
+  border-top: solid 1px var(--grey-200-b);
+}
+
+.more-close-item {
+  margin-left: auto;
+}
+
+.more-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.more-menu a {
+  color: #111;
+  font-size: 0.875rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.nav-container--dark .more-menu {
+  background: var(--grey-600-a);
+}
+
+.nav-container--dark .more-menu a {
+  color: var(--white);
 }
 
 .more::before {
@@ -154,9 +209,16 @@
   top: 50%;
   transform: translateY(-50%);
   pointer-events: none;
+  gap: 20px;
 }
 
 .nav-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-left: 12px;
+  color: #111;
+  text-decoration: none;
   background-color: var(--grey-100-a);
   border: none;
   font-size: 0.75rem;

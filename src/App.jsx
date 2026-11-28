@@ -11,8 +11,12 @@ import News from "./pages/News/News";
 import Sport from "./pages/Sport/Sport";
 import Weather from "./pages/Weather/Weather";
 import IPlayer from "./pages/iPlayer/IPlayer";
-import Sounds from "./pages/Sounds/Sounds.js";
+import Sounds from "./pages/Sounds/Sounds";
 import Bitesize from "./pages/Bitesize/bitesize";
+import CBeebies from "./pages/CBeebies/CBeebies";
+import Cbbc from "./pages/Cbbc/Cbbc";
+import Food from "./pages/Food/Food.js";
+import SearchButton from "./pages/SearchButton/SearchButton";
 
 function App() {
   return (
@@ -29,6 +33,10 @@ function App() {
           <Route path="/iplayer" element={<IPlayer />} />
           <Route path="/sounds" element={<Sounds />} />
           <Route path="/bitesize" element={<Bitesize />} />
+          <Route path="/cbeebies" element={<CBeebies />} />
+          <Route path="/cbbc" element={<Cbbc />} />
+          <Route path="/food" element={<Food />} />
+          <Route path="/search-button" element={<SearchButton />} />
         </Routes>
 
         <Footer />

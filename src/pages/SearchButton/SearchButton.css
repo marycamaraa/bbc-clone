@@ -1,0 +1,46 @@
+.search-form {
+  display: flex;
+  gap: 2px;
+}
+
+.search-input {
+  padding: 10px;
+  font-size: 17px;
+  border: 1px solid grey;
+  float: left;
+  width: 80%;
+  background: #f1f1f1;
+  padding-left: 40px;
+}
+.search-button {
+  float: left;
+  width: 100px;
+  padding: 10px;
+
+  background: var(--grey-100-a);
+  color: var(--black);
+  font-size: 17px;
+  border: 1px solid grey;
+  border-left: none;
+  cursor: pointer;
+
+  :hover{
+        background: #0b7dda;
+
+  }
+
+
+
+.search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+form.search-button::after {
+  content: "";
+  clear: both;
+  display: table;
+}
