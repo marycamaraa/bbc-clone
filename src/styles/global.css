@@ -9,6 +9,7 @@
   --grey-300-c: #c0c0c0;
   --grey-200-b: #d6d6d6;
   --grey-100-a: #eeeeee;
+  --almost-white: #f8f8f8;
   --white: #ffffff;
   --black: #020202;
 }
@@ -57,6 +58,7 @@
   --bright-red: rgb(235, 0, 0);
   --bright-yellow: rgb(255, 186, 0);
   --bright-blue: rgb(6, 126, 179);
+  --ocean-blue: #0051ad;
   --bright-pink: rgb(255, 76, 152);
   --bright-orange: rgb(250, 100, 0);
   --bright-purple: rgb(150, 60, 225);

@@ -1,12 +1,12 @@
 .main-search-form {
   display: flex;
   justify-content: center;
-  margin-top: 10px;
+  margin-top: 15px;
 }
 
 .search-feild {
   position: relative;
-  width: 50%;
+  width: 60%;
 }
 
 .field-icon {
@@ -24,20 +24,22 @@
   border: none;
   float: left;
   width: 100%;
-  height: 5%;
-  background: var(--grey-200-b);
+  height: 45px;
+  background: var(--almost-white);
   padding-left: 40px;
 }
 
-.search-input:hover {
-  border: 2px solid var(--black);
+.search-input:focus {
+  outline: 2px solid var(--black);
 }
 .search-button {
   display: flex;
   align-items: center;
   justify-content: center;
+  width: auto;
+  height: auto;
 
-  background: var(--grey-200-b);
+  background: var(--almost-white);
   color: var(--black);
   font-size: 17px;
   font-weight: bold;
@@ -47,9 +49,8 @@
 }
 
 .search-button:hover {
-  background: #0b7dda;
+  background: var(--ocean-blue);
   color: var(--white);
-  border: 2px solid var(--black);
   font-weight: bold;
 }
 
