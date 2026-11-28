@@ -19,8 +19,7 @@ function MoreNavbar() {
           <li>Parents </li>
           <li>Trending</li>
           <li>MyBitesize</li>
-          <li className="section-navbar-more">
-          </li>
+          <li className="section-navbar-more"></li>
         </ul>
       </div>
     </div>

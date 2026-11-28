@@ -14,7 +14,8 @@ This project was created to:
 ---
 
 ### Installation
-``` 
+
+```
 cd bbc-news-clone
 npm install
 npm start
